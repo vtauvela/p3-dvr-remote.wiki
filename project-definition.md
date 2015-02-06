@@ -2,11 +2,11 @@
 
 ### 1. Why does this project need to exist? 
 
-This project needs to exist for a number of reasons. The remote control is a prime example of poorly executed user experience design and is negligent of user interactivity and product usability. It's a great place to start for those who want to better understand the UX process, and to take a common household item and to improve its functionality through implementing UX/UI principles. This project needs to exist so that we can take what we've learned through the process and hopefully apply it to other commonly used products. We'll be able to look at everyday items from another perspective, and to solve specific user-based problems through the practice of visual and functional design.
+This project needs to exist for a few reasons. The remote control is a prime example of a commonly used product that exhibits terrible usability. It's a great place to start for those who want to better understand the UX process, to take an item and to improve its usability through implementing UX/UI principles. This project needs to exist so that we can take what we've learned through the process and hopefully apply it to other commonly used products that may not have great usability. We'll be able to look at everyday items from a UX/UI perspective, and to solve specific user-based problems through the practice of visual and functional design.
 
 ### 2. What aspects of this project are **_good_** user experiences? 
 
-
+Good user experience is when the user is able to do one of two things: to use the product right away with ease and without long-winded tutorials, or to learn how to use the product WHILE using it, like a step by step process. This allows for interactivity between the user and the product. The simple icons for pause, play, record are universal icons, so the user is able to quickly identify the purpose of these functions. I think good user experience in this project will be when the user is able to pick up the remote and easily use and navigate through the app.
 
 ### 3. What aspects of this project are **_bad_** user experiences? 
 
