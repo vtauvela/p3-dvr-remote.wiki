@@ -6,11 +6,11 @@ This project needs to exist for a few reasons. The remote control is a prime exa
 
 ### 2. What aspects of this project are **_good_** user experiences? 
 
-Good user experience is when the user is able to do one of two things: to use the product right away with ease and without long-winded tutorials, or to learn how to use the product WHILE using it, like a step by step process. This allows for interactivity between the user and the product. The simple icons for pause, play, record are universal icons, so the user is able to quickly identify the purpose of these functions. I think good user experience in this project will be when the user is able to pick up the remote and easily use and navigate through the app.
+Good user experience is when the user is able to do one of two things: to use the product right away with ease and without long-winded tutorials, and to learn how to use the product WHILE using it, like a step by step process. This allows for interactivity between the user and the product. The simple icons for pause, play, record are universally known icons, which makes for good use intuitive design. I think good user experience in this project will be when the user is able to pick up the remote and easily use and navigate through the app.
 
 ### 3. What aspects of this project are **_bad_** user experiences? 
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quisquam placeat nemo qui labore pariatur, doloribus numquam aliquam neque, optio voluptates commodi. 
+Bad user experience would be placing a complex intro/tutorial within the project. Even if it was a learn-as-you-go experience, too many windows and too much text over the interface wouldn't appeal to a user who just wants to touch and go. Another aspect of this project that would be bad user experience would be  
 
 ### 4. Describe the user(s) of, and also how they are **_using_** -- this project?
 
