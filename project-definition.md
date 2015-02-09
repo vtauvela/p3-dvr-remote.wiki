@@ -14,8 +14,7 @@ Bad user experience would be what you see in the average remote control today: t
 
 ### 4. Describe the user(s) of, and also how they are **_using_** -- this project?
 
- 
+The users of this project should span over any age range, but the primary target audience would be those who watch t.v. regularly. The average user is looking to do the simple tasks: browsing and searching shows, watching and recording them, etc. The DVR remote option would also give them the advantage of watching whatever they like whenever, wherever. They would use this project to enhance their experience as far as being able to control when and how they watch their shows.
 
-### 5. What solutions may exist to improve the overall User Experience (UX)? Reference
+### 5. What solutions may exist to improve the overall User Experience (UX)? 
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quisquam placeat nemo qui labore pariatur, doloribus numquam aliquam neque, optio voluptates commodi. 
